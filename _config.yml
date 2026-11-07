@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Nadav Kohen"
 title_separator          : "-"
 name                     : &name "Dr. Nadav Kohen"
-description              : &description "Cryptography Researcher at Chaincode Labs"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Cryptography Researcher at the 2140 Foundation"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://nkohen.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.jpg"
   name             : "Dr. Nadav Kohen"
   pronouns         : # example: "she/her"  
-  bio              : "Cryptography Researcher at Chaincode Labs, chess, formal verification, and automatic sequence enthusiast"
-  location         : "New York City"
-  employer         : '<a href="https://chaincode.com/" style="display: inline;">Chaincode Labs</a>'
+  bio              : "Cryptography Researcher at the 2140 Foundation, chess, formal verification, and automatic sequence enthusiast"
+  location         : "Decorah"
+  employer         : '<a href="https://2140.dev/" style="display: inline;">2140 Foundation</a>'
   uri              : # URL
-  email            : "nadav@chaincode.com" 
+  email            : "nadav@2140.dev" 
 
   # Academic websites
   academia         : # URL
@@ -63,7 +63,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : nadav-kohen-963468159
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

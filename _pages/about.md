@@ -9,10 +9,17 @@ redirect_from:
 
 This website hosts my publications and educational blog!
 
-I am a cryptography researcher at [Chaincode Labs](https://chaincode.com/), and sometimes I am an instructor at [MathILy](https://mathily.org/).
+I am a cryptography researcher and educator at the [2140 Foundation](https://2140.dev/), previously at [Chaincode Labs](https://chaincode.com), and sometimes I am an instructor at [MathILy](https://mathily.org/).
 
 # Research
-I am currently working on nested multi-party digital signatures for improved privacy, programmability and self-custody on Bitcoin. By multi-party signatures, I am referring to schemes where many keys are aggregated into a single key, and the owners of the partial keys can collaborate to generate digital signatures for their shared aggregate key. By nested multi-party signatures, I am referring to multi-party signature schemes where a single partial key can itself be the result of another group of parties aggregating their keys, and these "nested" parties can collaboratively generate all of the messages required to generate their part of a top-level aggregate signature.
+I am currently working on optimization, advanced functionalities, and other applications of isogeny-based digital signatures. By advanced functionality I mean things such as blind signatures, adaptor signatures, threshold signatures and the like.
+
+I also study nested multi-party Schnorr signatures for improved privacy, programmability and self-custody on Bitcoin. By multi-party signatures, I am referring to schemes where many keys are aggregated into a single key, and the owners of the partial keys can collaborate to generate digital signatures for their shared aggregate key. By nested multi-party signatures, I am referring to multi-party signature schemes where a single partial key can itself be the result of another group of parties aggregating their keys, and these "nested" parties can collaboratively generate all of the messages required to generate their part of a top-level aggregate signature.
+
+I also dabble in AI harness building for making mathematical endeavors accessible to humans:
+* [Learning Edge Tutor](https://github.com/nkohen/learning-edge-tutor)
+* [Technical Writing and Reading](https://github.com/nkohen/math-io)
+* [Technical Research Assistant](https://github.com/nkohen/init-math)
 
 In my "past life" as a software engineer, I co-authored the Discreet Log Contract (DLC) [open-source specification](https://github.com/discreetlogcontracts/dlcspecs).
 
