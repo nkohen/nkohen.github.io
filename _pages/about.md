@@ -23,5 +23,8 @@ I also dabble in AI harness building for making mathematical endeavors accessibl
 
 In my "past life" as a software engineer, I co-authored the Discreet Log Contract (DLC) [open-source specification](https://github.com/discreetlogcontracts/dlcspecs).
 
+# Teaching
+I am an instructor at [MathILy](https://mathily.org/) and the co-creator of [Cryptography Camp](https://github.com/cryptography-camp/prework).
+
 # Education
 I received my PhD in Mathematics from Indiana University (2021-2025), where I studied Algebraic Number Theory and Algebraic Geometry, but ultimately did my research in Automatic Sequences, which was the topic of [my dissertation](/publication/2025-12-16-the-automatic-study-of-constant-term-sequences-modulo-prime-powers). I received a B.S. in Mathematics and in Computer Science from the University of Iowa (2016-2018).
