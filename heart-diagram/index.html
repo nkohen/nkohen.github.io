@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Heart-Diagram</title>
-<link rel="stylesheet" href="./style-ad0f21f2ab5813e3.css" integrity="sha384-ixBy78xfIPMFxjBSEEai5UgSjoFJc4ZjKQf1aoDrl9SWXsRPqsc2Lh6B2cmzakUM"/>
+<link rel="stylesheet" href="./style-78119a21cf511f83.css" integrity="sha384-1FpeSPJ+APIb7cptgowebWjZwWxjp4UwSK8CM3m+AWPz6yWwfeiTM8EBOg+LoaBf"/>
 
 <script type="module">
-import init, * as bindings from './heart-web-d07b8870da3868b5.js';
+import init, * as bindings from './heart-web-ab56452d2fdd1f0a.js';
 
-const wasm = await init({ module_or_path: './heart-web-7d82244bd769e852_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-a37e59dafd317d4b_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,7 +19,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-d07b8870da3868b5.js" crossorigin="anonymous" integrity="sha384-AIRMB+xGps6v56LuDy2DSsnry8vrcEZevBEZLFMiWHhjABiUOXhc42xigT7KYn25"><link rel="preload" href="./heart-web-7d82244bd769e852_bg.wasm" crossorigin="anonymous" integrity="sha384-3DY8CZXxRpV98S7vFJP2jf4MKiM/dKSlNwyniU1UETJDq7d3cXUdfm0u/atAP2f8" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-ab56452d2fdd1f0a.js" crossorigin="anonymous" integrity="sha384-RDKYN5lzi3Qcge6SpKruxzynxmLA7c7mnnf51pChmA3QYIx034cjNOsU/yzPUddy"><link rel="preload" href="./heart-web-a37e59dafd317d4b_bg.wasm" crossorigin="anonymous" integrity="sha384-TIjDI2KFvdf9uFF80K3djo9HaRIs4Ps/apTHVO9fRgFH6p/OlP7uIyN/iJsRmq8T" as="fetch" type="application/wasm"></head>
 <body>
 <header>
   <button type="button" id="undo" data-do="undo">Undo</button>

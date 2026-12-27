@@ -41,7 +41,8 @@ main { flex: 1; display: flex; min-height: 0; }
 select, input[type="text"], textarea { font: inherit; padding: 8px; border: 1px solid #b9c1cc; border-radius: 8px; background: #fff; color: inherit; -webkit-user-select: text; user-select: text; }
 .name { display: grid; gap: 4px; margin-bottom: 8px; font-size: 14px; color: #4d5866; }
 .name input, .name textarea { font-size: 17px; color: #1c2430; width: 100%; resize: vertical; }
-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding: 6px 12px; font-size: 13px; color: #4d5866; background: #fff; border-top: 1px solid #cfd5dd; }
+/* Room for a second line, so that a long hint does not shift the drawing. */
+footer { display: flex; flex-wrap: wrap; align-content: center; min-height: 53px; box-sizing: border-box; justify-content: space-between; gap: 4px 20px; padding: 6px 12px; font-size: 13px; color: #4d5866; background: #fff; border-top: 1px solid #cfd5dd; }
 #status { color: #1c2430; font-weight: 600; }
 @media (max-width: 760px) {
   main { flex-direction: column; }
