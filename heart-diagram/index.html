@@ -10,7 +10,7 @@
 <script type="module">
 import init, * as bindings from './heart-web-d07b8870da3868b5.js';
 
-const wasm = await init({ module_or_path: './heart-web-d4779ee075627e6d_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-7d82244bd769e852_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,12 +19,13 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-d07b8870da3868b5.js" crossorigin="anonymous" integrity="sha384-AIRMB+xGps6v56LuDy2DSsnry8vrcEZevBEZLFMiWHhjABiUOXhc42xigT7KYn25"><link rel="preload" href="./heart-web-d4779ee075627e6d_bg.wasm" crossorigin="anonymous" integrity="sha384-uFmNuPBKISyEGlP9e5zoq2XA2AFZhPtBhpsY+S5gPzk/AzfLD5sJd0jmEuic88ll" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-d07b8870da3868b5.js" crossorigin="anonymous" integrity="sha384-AIRMB+xGps6v56LuDy2DSsnry8vrcEZevBEZLFMiWHhjABiUOXhc42xigT7KYn25"><link rel="preload" href="./heart-web-7d82244bd769e852_bg.wasm" crossorigin="anonymous" integrity="sha384-3DY8CZXxRpV98S7vFJP2jf4MKiM/dKSlNwyniU1UETJDq7d3cXUdfm0u/atAP2f8" as="fetch" type="application/wasm"></head>
 <body>
 <header>
   <button type="button" id="undo" data-do="undo">Undo</button>
   <button type="button" id="redo" data-do="redo">Redo</button>
   <button type="button" id="draw" data-do="draw" aria-pressed="false">Draw a vessel</button>
+  <button type="button" id="draw-bulge" data-do="draw-bulge" aria-pressed="false">Draw a bulge</button>
   <details>
     <summary>Add left SVC</summary>
     <div>
