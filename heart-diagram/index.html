@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Heart-Diagram</title>
-<link rel="stylesheet" href="./style-78119a21cf511f83.css" integrity="sha384-1FpeSPJ+APIb7cptgowebWjZwWxjp4UwSK8CM3m+AWPz6yWwfeiTM8EBOg+LoaBf"/>
+<link rel="stylesheet" href="./style-cfd43d59e0e75cfd.css" integrity="sha384-DB7c7Ofb2XDQLNEwUb0lREe8BP38S4cIUkzM7+IrUow2UPSkD0VBxxFO44kIbxWW"/>
 
 <script type="module">
-import init, * as bindings from './heart-web-9d557a09f1ab37ca.js';
+import init, * as bindings from './heart-web-20de6a332e64313b.js';
 
-const wasm = await init({ module_or_path: './heart-web-d96c7a785f6ad94f_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-754a98280d991128_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,7 +19,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-9d557a09f1ab37ca.js" crossorigin="anonymous" integrity="sha384-EIhFI+gs8WefsWBdwtutmw30XV4RFJJDctShu7g7wAE2bIeOxOiUn7kiq6l4nwPm"><link rel="preload" href="./heart-web-d96c7a785f6ad94f_bg.wasm" crossorigin="anonymous" integrity="sha384-W17bZYq0B89wNHbUHz8s/tp3NfPeI1cBfFS8cvF3ngFEzgh5sk2AIW/HSaV0z+sz" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-20de6a332e64313b.js" crossorigin="anonymous" integrity="sha384-gRWrXxC/Plm9BHLMeQodB84iixYnbvdeltmk4f47oH+kzQRZelWxM6u18OQcKQJc"><link rel="preload" href="./heart-web-754a98280d991128_bg.wasm" crossorigin="anonymous" integrity="sha384-oB3aQ2nOLHFNMC6hjCf8J8Xv0MAXmcTdnhRhqOgXTrQmtDBdh+sphQGQ3mLp+vU0" as="fetch" type="application/wasm"></head>
 <body>
 <header>
   <button type="button" id="undo" data-do="undo">Undo</button>
@@ -34,6 +34,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     </div>
   </details>
   <span class="gap"></span>
+  <button type="button" id="feedback-open" data-fb="open" aria-expanded="false" aria-controls="feedback">Feedback</button>
   <button type="button" data-do="fit">Fit</button>
   <details class="right">
     <summary>File</summary>
@@ -53,6 +54,17 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     <g id="overlay"></g>
   </svg>
   <aside id="panel" aria-label="Selected part"></aside>
+  <section id="feedback" aria-label="Feedback" hidden>
+    <h2>Feedback</h2>
+    <p>Press Record, then talk while you work. Tap what you mean. Your voice, the diagram and what you do in it are kept together.</p>
+    <p><b>Do not say or type patient names or numbers.</b> Nothing leaves this device until you send it.</p>
+    <button type="button" class="main" data-fb="record">Record while you work</button>
+    <label class="name"><span>Or type a note about what is selected</span><textarea id="feedback-text" rows="3"></textarea></label>
+    <button type="button" data-fb="note">Add note</button>
+    <ul id="feedback-items"></ul>
+    <button type="button" class="main" id="feedback-send" data-fb="send" hidden>Send feedback</button>
+    <button type="button" data-fb="close">Close</button>
+  </section>
 </main>
 <footer><span id="status" role="status"></span><span>Prototype. Anatomy not yet reviewed by a cardiologist. Do not enter patient names or numbers.</span></footer>
 </body>
