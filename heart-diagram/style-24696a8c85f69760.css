@@ -23,7 +23,8 @@ details > div {
   position: absolute; z-index: 2; top: 50px; left: 0; width: max-content; padding: 8px;
   display: grid; gap: 6px; background: #fff; border: 1px solid #b9c1cc; border-radius: 10px; box-shadow: 0 6px 20px #0003;
 }
-details.right > div { left: auto; right: 0; }
+#hearts { max-height: calc(100dvh - 110px); overflow-y: auto; }
+#hearts button { justify-content: flex-start; text-align: left; }
 .file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 main { position: relative; flex: 1; display: flex; min-height: 0; }
 #stage { flex: 1; min-width: 0; min-height: 0; touch-action: none; cursor: default; }

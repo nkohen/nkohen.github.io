@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Heart-Diagram</title>
-<link rel="stylesheet" href="./style-cfd43d59e0e75cfd.css" integrity="sha384-DB7c7Ofb2XDQLNEwUb0lREe8BP38S4cIUkzM7+IrUow2UPSkD0VBxxFO44kIbxWW"/>
+<link rel="stylesheet" href="./style-24696a8c85f69760.css" integrity="sha384-7BF7Fr7XRF7URJsMxgFLkXFnCt1nLLoMVUuT0ESV0KRzfejeINkgY+zOYgaEi6m6"/>
 
 <script type="module">
-import init, * as bindings from './heart-web-20de6a332e64313b.js';
+import init, * as bindings from './heart-web-bac6681b88d5ec3.js';
 
-const wasm = await init({ module_or_path: './heart-web-754a98280d991128_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-4548f379178b64d4_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,14 +19,28 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-20de6a332e64313b.js" crossorigin="anonymous" integrity="sha384-gRWrXxC/Plm9BHLMeQodB84iixYnbvdeltmk4f47oH+kzQRZelWxM6u18OQcKQJc"><link rel="preload" href="./heart-web-754a98280d991128_bg.wasm" crossorigin="anonymous" integrity="sha384-oB3aQ2nOLHFNMC6hjCf8J8Xv0MAXmcTdnhRhqOgXTrQmtDBdh+sphQGQ3mLp+vU0" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-bac6681b88d5ec3.js" crossorigin="anonymous" integrity="sha384-sJy08slty27HaGKDQPgcliobKf+kCU/0OLK10oW9ApKzFAuhKJSq/lWC4PUw8G+0"><link rel="preload" href="./heart-web-4548f379178b64d4_bg.wasm" crossorigin="anonymous" integrity="sha384-AOr+TrDqnzIWnNXAc2spNlejqcpN2n+XG8BvBgqrSGJVSDa9nnnUh8vnc8zRuMZY" as="fetch" type="application/wasm"></head>
 <body>
 <header>
+  <details name="menu">
+    <summary>New</summary>
+    <div id="hearts"></div>
+  </details>
+  <details name="menu">
+    <summary>File</summary>
+    <div>
+      <label class="file">Open…<input type="file" id="open" accept=".json,application/json"></label>
+      <button type="button" data-do="save">Save</button>
+      <button type="button" data-do="png">Save as picture (PNG)</button>
+      <button type="button" data-do="svg">Save as picture (SVG)</button>
+    </div>
+  </details>
   <button type="button" id="undo" data-do="undo">Undo</button>
   <button type="button" id="redo" data-do="redo">Redo</button>
   <button type="button" id="draw" data-do="draw" aria-pressed="false">Draw a vessel</button>
   <button type="button" id="draw-bulge" data-do="draw-bulge" aria-pressed="false">Draw a bulge</button>
-  <details>
+  <button type="button" id="erase" data-do="erase" aria-pressed="false">Erase</button>
+  <details name="menu">
     <summary>Add left SVC</summary>
     <div>
       <button type="button" data-do="lsvc-cs">To the coronary sinus</button>
@@ -36,16 +50,6 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   <span class="gap"></span>
   <button type="button" id="feedback-open" data-fb="open" aria-expanded="false" aria-controls="feedback">Feedback</button>
   <button type="button" data-do="fit">Fit</button>
-  <details class="right">
-    <summary>File</summary>
-    <div>
-      <button type="button" data-do="new">New from normal heart</button>
-      <label class="file">Open…<input type="file" id="open" accept=".json,application/json"></label>
-      <button type="button" data-do="save">Save</button>
-      <button type="button" data-do="png">Save as picture (PNG)</button>
-      <button type="button" data-do="svg">Save as picture (SVG)</button>
-    </div>
-  </details>
 </header>
 <main>
   <svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-label="Heart diagram">
