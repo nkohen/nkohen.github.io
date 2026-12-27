@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Heart-Diagram</title>
+<link rel="stylesheet" href="./style-ad0f21f2ab5813e3.css" integrity="sha384-ixBy78xfIPMFxjBSEEai5UgSjoFJc4ZjKQf1aoDrl9SWXsRPqsc2Lh6B2cmzakUM"/>
+
+<script type="module">
+import init, * as bindings from './heart-web-459724b71059fd3d.js';
+
+const wasm = await init({ module_or_path: './heart-web-477152c5fd9a60ae_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="./heart-web-459724b71059fd3d.js" crossorigin="anonymous" integrity="sha384-2P//VkeYx1uDUHZaGGxEBdod76PlhNY7432usXnyzWBacHxtoY9QaNCLrQImRD1p"><link rel="preload" href="./heart-web-477152c5fd9a60ae_bg.wasm" crossorigin="anonymous" integrity="sha384-1U8uh90hlGDo0WaPO7J9vK31ZweSWBz47uBtOl1afeSmepGD7MTLHV5LXgoK1Z3X" as="fetch" type="application/wasm"></head>
+<body>
+<header>
+  <button type="button" id="undo" data-do="undo">Undo</button>
+  <button type="button" id="redo" data-do="redo">Redo</button>
+  <button type="button" id="draw" data-do="draw" aria-pressed="false">Draw a vessel</button>
+  <details>
+    <summary>Add left SVC</summary>
+    <div>
+      <button type="button" data-do="lsvc-cs">To the coronary sinus</button>
+      <button type="button" data-do="lsvc-la">To the left atrium</button>
+    </div>
+  </details>
+  <span class="gap"></span>
+  <button type="button" data-do="fit">Fit</button>
+  <details class="right">
+    <summary>File</summary>
+    <div>
+      <button type="button" data-do="new">New from normal heart</button>
+      <label class="file">Open…<input type="file" id="open" accept=".json,application/json"></label>
+      <button type="button" data-do="save">Save</button>
+      <button type="button" data-do="png">Save as picture (PNG)</button>
+      <button type="button" data-do="svg">Save as picture (SVG)</button>
+    </div>
+  </details>
+</header>
+<main>
+  <svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-label="Heart diagram">
+    <rect width="1000" height="1200" fill="#fff"/>
+    <g id="drawing"></g>
+    <g id="overlay"></g>
+  </svg>
+  <aside id="panel" aria-label="Selected part"></aside>
+</main>
+<footer><span id="status" role="status"></span><span>Prototype. Anatomy not yet reviewed by a cardiologist. Do not enter patient names or numbers.</span></footer>
+</body>
+</html>
