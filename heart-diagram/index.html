@@ -8,9 +8,9 @@
 <link rel="stylesheet" href="./style-ad3fd8cded4c9e49.css" integrity="sha384-wI6zHAL8Zx6PM23ijc9EStMPp3LoVQZgQCQLT4mdi1r1+9TyhZ9mmlkvEdZrZY2x"/>
 
 <script type="module">
-import init, * as bindings from './heart-web-25a3b032f1a2006d.js';
+import init, * as bindings from './heart-web-3057340c3febd045.js';
 
-const wasm = await init({ module_or_path: './heart-web-61ede6f70551a484_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-a4f3bd0969033396_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,7 +19,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-25a3b032f1a2006d.js" crossorigin="anonymous" integrity="sha384-YeoX9N0oUXavEKXdCcZ2UP9xPzdgoDNu+UvLi0zk4wnEtMTutb1ZIrxQA7CQbKqe"><link rel="preload" href="./heart-web-61ede6f70551a484_bg.wasm" crossorigin="anonymous" integrity="sha384-HJ5+Xx8LaPOrGGEUm6wN7cpRCpoGGLsZRwQvJAmXvbmpoPOHO5T5ElG6/B9ubQcF" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-3057340c3febd045.js" crossorigin="anonymous" integrity="sha384-2YZL1HO1qGwLBMa39nGbfz200qLCyVd5gvDVdohfPeZpDYbaAUnHDCqxLFuAZXrp"><link rel="preload" href="./heart-web-a4f3bd0969033396_bg.wasm" crossorigin="anonymous" integrity="sha384-2vs1AkkaM6RGhOe27awbp9lvv409IEaOoRUjIbLDgz8HxgxMjFguu90znerE491D" as="fetch" type="application/wasm"></head>
 <body>
 <header>
   <details name="menu">
@@ -72,7 +72,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   <section id="feedback" aria-label="Feedback" hidden>
     <h2>Feedback</h2>
     <p>Press Record, then talk while you work. Tap what you mean. Your voice, the diagram and what you do in it are kept together.</p>
-    <p><b>Do not say or type patient names or numbers.</b> Nothing leaves this device until you send it.</p>
+    <p><b>Do not say or type patient names or numbers.</b> Nothing leaves this device until you send it. A note or recording keeps the diagram as it was then, with any names on it: to take one back, delete it from the list.</p>
     <button type="button" class="main" data-fb="record">Record while you work</button>
     <label class="name"><span>Or type a note about what is selected</span><textarea id="feedback-text" rows="3"></textarea></label>
     <button type="button" data-fb="note">Add note</button>
