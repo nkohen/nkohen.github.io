@@ -5,7 +5,9 @@ body {
   font: 16px/1.4 system-ui, sans-serif; color: #1c2430; background: #e9ecf0;
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
 }
-header { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 12px; background: #fff; border-bottom: 1px solid #cfd5dd; }
+header { display: flex; flex-wrap: wrap; gap: 8px 6px; padding: 8px 10px; background: #fff; border-bottom: 1px solid #cfd5dd; }
+header > button, header summary { padding: 0 10px; font-size: 15px; }
+header summary::after { margin-left: 5px; }
 .gap { flex: 1; }
 button, summary, .file {
   display: flex; align-items: center; min-height: 44px; padding: 0 14px; font: inherit; color: inherit;
@@ -37,6 +39,7 @@ main { position: relative; flex: 1; display: flex; min-height: 0; }
 #panel p { margin: 6px 0; font-size: 14px; color: #4d5866; }
 #panel section { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e1e5ea; }
 .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.buttons.one { grid-template-columns: 1fr; }
 .buttons button { justify-content: center; }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; }
 .row span { font-size: 15px; }

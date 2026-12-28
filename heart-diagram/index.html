@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Heart-Diagram</title>
-<link rel="stylesheet" href="./style-26a878c95b63b5fd.css" integrity="sha384-42sKcPi2KUYcWsMepvoUtFBmL9pw0Ngo0i4MMW28Ctxcg1J+io3SHH+4ZiT75cfv"/>
+<link rel="stylesheet" href="./style-ad3fd8cded4c9e49.css" integrity="sha384-wI6zHAL8Zx6PM23ijc9EStMPp3LoVQZgQCQLT4mdi1r1+9TyhZ9mmlkvEdZrZY2x"/>
 
 <script type="module">
-import init, * as bindings from './heart-web-c1bad116e142cb1a.js';
+import init, * as bindings from './heart-web-25a3b032f1a2006d.js';
 
-const wasm = await init({ module_or_path: './heart-web-45ddd5fca2153243_bg.wasm' });
+const wasm = await init({ module_or_path: './heart-web-61ede6f70551a484_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -19,7 +19,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="./heart-web-c1bad116e142cb1a.js" crossorigin="anonymous" integrity="sha384-k8bHYG40um9nXk5Qg3G1/TBV3FU4dBZAwAyBUPInTNq2Slm8pe2ntXNSP6n0E/lE"><link rel="preload" href="./heart-web-45ddd5fca2153243_bg.wasm" crossorigin="anonymous" integrity="sha384-i+ApaiCi+Lucvt3SoIMA9kPnJSPy/LjPZqE34adiP3JV71fCDjDYNV//mMubvOCD" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./heart-web-25a3b032f1a2006d.js" crossorigin="anonymous" integrity="sha384-YeoX9N0oUXavEKXdCcZ2UP9xPzdgoDNu+UvLi0zk4wnEtMTutb1ZIrxQA7CQbKqe"><link rel="preload" href="./heart-web-61ede6f70551a484_bg.wasm" crossorigin="anonymous" integrity="sha384-HJ5+Xx8LaPOrGGEUm6wN7cpRCpoGGLsZRwQvJAmXvbmpoPOHO5T5ElG6/B9ubQcF" as="fetch" type="application/wasm"></head>
 <body>
 <header>
   <details name="menu">
@@ -39,9 +39,11 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   <button type="button" id="redo" data-do="redo">Redo</button>
   <button type="button" id="draw" data-do="draw" aria-pressed="false">Draw a vessel</button>
   <button type="button" id="draw-bulge" data-do="draw-bulge" aria-pressed="false">Draw a bulge</button>
+  <button type="button" id="draw-line" data-do="draw-line" aria-pressed="false">Draw a line</button>
   <button type="button" id="erase" data-do="erase" aria-pressed="false">Erase</button>
+  <button type="button" id="select-area" data-do="select-area" aria-pressed="false">Select an area</button>
   <details name="menu">
-    <summary>Change anatomy</summary>
+    <summary>Anatomy</summary>
     <div>
       <button type="button" data-do="lsvc-cs">Add a left SVC to the coronary sinus</button>
       <button type="button" data-do="lsvc-la">Add a left SVC to the left atrium</button>
